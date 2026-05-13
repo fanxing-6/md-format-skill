@@ -1,0 +1,6 @@
+interface:
+  display_name: "MD Format"
+  short_description: "整理 Markdown 文件并检查常见渲染风险问题"
+  default_prompt: "Use $md-format-skill 整理这个 Markdown 文件，并检查它是否能正确渲染。"
+policy:
+  allow_implicit_invocation: true
